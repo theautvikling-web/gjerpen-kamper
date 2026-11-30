@@ -2524,6 +2524,25 @@
    "turnid": 451995
   },
   {
+   "id": 8428626,
+   "dato": "2026-12-05",
+   "tid": "1430",
+   "lag": "J16 1",
+   "lag2": null,
+   "hjemme": "Pors  ",
+   "borte": "Gjerpen",
+   "gjerpenHjemme": false,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Vestsidahallen",
+   "bane": "Vestsidahallen ",
+   "turnering": "Jenter 16 år A02",
+   "turnid": 449390
+  },
+  {
    "id": 8510660,
    "dato": "2026-12-05",
    "tid": "1440",
@@ -2579,25 +2598,6 @@
    "bane": "Porsgrunn Arena 2 - mini 2",
    "turnering": "Desember J7 2 - Porsgrunn Arena",
    "turnid": 451995
-  },
-  {
-   "id": 8428626,
-   "dato": "2026-12-05",
-   "tid": "1655",
-   "lag": "J16 1",
-   "lag2": null,
-   "hjemme": "Pors  ",
-   "borte": "Gjerpen",
-   "gjerpenHjemme": false,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Vestsidahallen",
-   "bane": "Vestsidahallen ",
-   "turnering": "Jenter 16 år A02",
-   "turnid": 449390
   },
   {
    "id": 8508108,
@@ -2887,7 +2887,7 @@
   {
    "id": 8461434,
    "dato": "2026-12-09",
-   "tid": "1830",
+   "tid": "1915",
    "lag": "J16 1",
    "lag2": null,
    "hjemme": "Kragerø",
