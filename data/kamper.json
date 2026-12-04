@@ -2473,13 +2473,13 @@
    "turnid": 449306
   },
   {
-   "id": 8510655,
+   "id": 8520240,
    "dato": "2026-12-05",
    "tid": "1300",
    "lag": "J07 1",
    "lag2": null,
    "hjemme": "Gjerpen",
-   "borte": "Herøya",
+   "borte": "Hei",
    "gjerpenHjemme": true,
    "internt": false,
    "res": null,
@@ -2492,7 +2492,7 @@
    "turnid": 451995
   },
   {
-   "id": 8510656,
+   "id": 8520241,
    "dato": "2026-12-05",
    "tid": "1320",
    "lag": "J07 2",
@@ -2511,23 +2511,23 @@
    "turnid": 451995
   },
   {
-   "id": 8510659,
+   "id": 8520252,
    "dato": "2026-12-05",
    "tid": "1420",
    "lag": "J07 1",
    "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Stridsklev",
-   "gjerpenHjemme": true,
+   "hjemme": "Urædd 2",
+   "borte": "Gjerpen",
+   "gjerpenHjemme": false,
    "internt": false,
    "res": null,
    "spilt": false,
    "utsatt": false,
    "avlyst": false,
    "hall": "Porsgrunn Arena",
-   "bane": "Porsgrunn Arena 2 - mini 2",
-   "turnering": "Desember J7 2 - Porsgrunn Arena",
-   "turnid": 451995
+   "bane": "Porsgrunn Arena 2 - mini 1",
+   "turnering": "Desember J7 1 - Porsgrunn Arena",
+   "turnid": 451994
   },
   {
    "id": 8428626,
@@ -2549,7 +2549,7 @@
    "turnid": 449390
   },
   {
-   "id": 8510660,
+   "id": 8520245,
    "dato": "2026-12-05",
    "tid": "1440",
    "lag": "J07 2",
@@ -2568,7 +2568,7 @@
    "turnid": 451995
   },
   {
-   "id": 8510662,
+   "id": 8520247,
    "dato": "2026-12-05",
    "tid": "1540",
    "lag": "J07 2",
@@ -2587,7 +2587,7 @@
    "turnid": 451995
   },
   {
-   "id": 8510663,
+   "id": 8520248,
    "dato": "2026-12-05",
    "tid": "1600",
    "lag": "J07 1",
