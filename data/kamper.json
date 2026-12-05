@@ -2444,8 +2444,11 @@
    "borte": "Kvelde",
    "gjerpenHjemme": true,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    6,
+    16
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Gjerpenhallen",
@@ -2463,8 +2466,11 @@
    "borte": "Ros",
    "gjerpenHjemme": true,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    14,
+    27
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Gjerpenhallen",
@@ -2539,8 +2545,11 @@
    "borte": "Gjerpen",
    "gjerpenHjemme": false,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    29,
+    17
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Vestsidahallen",
