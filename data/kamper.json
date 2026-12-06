@@ -2823,8 +2823,11 @@
    "borte": "Gjerpen",
    "gjerpenHjemme": false,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    24,
+    15
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Sparebanken Norge Arena",
@@ -2880,8 +2883,11 @@
    "borte": "Gjerpen 2",
    "gjerpenHjemme": false,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    23,
+    24
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Heistadhallen 1",
