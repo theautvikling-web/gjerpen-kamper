@@ -2643,8 +2643,11 @@
    "borte": "Sandefjord TIF 3",
    "gjerpenHjemme": true,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    18,
+    9
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Gjerpenhallen",
@@ -2700,8 +2703,11 @@
    "borte": "Gjerpen 2",
    "gjerpenHjemme": false,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    21,
+    11
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Tjøllinghallen",
@@ -2776,8 +2782,11 @@
    "borte": "Skade",
    "gjerpenHjemme": true,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    15,
+    8
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Gjerpenhallen",
