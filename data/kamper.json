@@ -1196,28 +1196,6 @@
    "turnid": 449139
   },
   {
-   "id": 8419012,
-   "dato": "2026-10-31",
-   "tid": "1105",
-   "lag": "J13 1",
-   "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Gulset",
-   "gjerpenHjemme": true,
-   "internt": false,
-   "res": [
-    12,
-    21
-   ],
-   "spilt": true,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter 13 år A02",
-   "turnid": 449306
-  },
-  {
    "id": 8409949,
    "dato": "2026-10-31",
    "tid": "1210",
@@ -3065,25 +3043,6 @@
    "bane": "Gjerpenhallen",
    "turnering": "Jenter 14 år B03",
    "turnid": 449343
-  },
-  {
-   "id": 8419027,
-   "dato": "2026-12-13",
-   "tid": "1215",
-   "lag": "J13 1",
-   "lag2": null,
-   "hjemme": "Gulset",
-   "borte": "Gjerpen",
-   "gjerpenHjemme": false,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gulsethallen",
-   "bane": "Gulsethallen",
-   "turnering": "Jenter 13 år A02",
-   "turnid": 449306
   }
  ]
 }
