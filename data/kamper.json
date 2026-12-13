@@ -2968,8 +2968,11 @@
    "borte": "Gulset",
    "gjerpenHjemme": true,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    3,
+    17
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Gjerpenhallen",
@@ -2987,8 +2990,11 @@
    "borte": "Gjerpen",
    "gjerpenHjemme": false,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    13,
+    20
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Porsgrunn Arena",
@@ -3006,8 +3012,11 @@
    "borte": "Skarphedin",
    "gjerpenHjemme": true,
    "internt": false,
-   "res": null,
-   "spilt": false,
+   "res": [
+    17,
+    14
+   ],
+   "spilt": true,
    "utsatt": false,
    "avlyst": false,
    "hall": "Gjerpenhallen",
