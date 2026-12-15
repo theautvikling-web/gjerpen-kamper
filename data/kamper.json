@@ -4114,25 +4114,6 @@
    "turnid": 452027
   },
   {
-   "id": 8511380,
-   "dato": "2027-02-14",
-   "tid": "1610",
-   "lag": "J14 2",
-   "lag2": null,
-   "hjemme": "Ulefoss/Skade",
-   "borte": "Gjerpen 2",
-   "gjerpenHjemme": false,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Ulefosshallen",
-   "bane": "Ulefosshallen",
-   "turnering": "Jenter 14 år Vår B01",
-   "turnid": 452278
-  },
-  {
    "id": 8518621,
    "dato": "2027-02-14",
    "tid": "1715",
@@ -4150,6 +4131,25 @@
    "bane": "Ulefosshallen",
    "turnering": "Jenter 11 år Vår B01",
    "turnid": 452027
+  },
+  {
+   "id": 8511380,
+   "dato": "2027-02-15",
+   "tid": "1930",
+   "lag": "J14 2",
+   "lag2": null,
+   "hjemme": "Ulefoss/Skade",
+   "borte": "Gjerpen 2",
+   "gjerpenHjemme": false,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Ulefosshallen",
+   "bane": "Ulefosshallen",
+   "turnering": "Jenter 14 år Vår B01",
+   "turnid": 452278
   },
   {
    "id": 8518624,
