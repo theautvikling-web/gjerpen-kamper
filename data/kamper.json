@@ -3107,25 +3107,6 @@
    "turnid": 452019
   },
   {
-   "id": 8506460,
-   "dato": "2027-01-09",
-   "tid": "1055",
-   "lag": "J13 1",
-   "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Urædd",
-   "gjerpenHjemme": true,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter 13 år Vår A02",
-   "turnid": 452037
-  },
-  {
    "id": 8518646,
    "dato": "2027-01-09",
    "tid": "1330",
@@ -3162,6 +3143,25 @@
    "bane": "Gjerpenhallen",
    "turnering": "Jenter 16 år Vår A02",
    "turnid": 452718
+  },
+  {
+   "id": 8506460,
+   "dato": "2027-01-10",
+   "tid": "1330",
+   "lag": "J13 1",
+   "lag2": null,
+   "hjemme": "Gjerpen",
+   "borte": "Urædd",
+   "gjerpenHjemme": true,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Gjerpenhallen",
+   "bane": "Gjerpenhallen",
+   "turnering": "Jenter 13 år Vår A02",
+   "turnid": 452037
   },
   {
    "id": 8518652,
@@ -3352,25 +3352,6 @@
    "bane": "Bugårdshallen B",
    "turnering": "Jenter 16 år Vår A02",
    "turnid": 452718
-  },
-  {
-   "id": 8505868,
-   "dato": "2027-01-16",
-   "tid": "1700",
-   "lag": "J12 1",
-   "lag2": null,
-   "hjemme": "Stag",
-   "borte": "Gjerpen",
-   "gjerpenHjemme": false,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Stavernhallen",
-   "bane": "Stavernhallen",
-   "turnering": "Jenter 12 år Vår B04",
-   "turnid": 452019
   },
   {
    "id": 8508330,
@@ -3618,6 +3599,25 @@
    "bane": "Kragerøhallen bane 1",
    "turnering": "Jenter 16 år Vår B01",
    "turnid": 452719
+  },
+  {
+   "id": 8505868,
+   "dato": "2027-01-26",
+   "tid": "1830",
+   "lag": "J12 1",
+   "lag2": null,
+   "hjemme": "Stag",
+   "borte": "Gjerpen",
+   "gjerpenHjemme": false,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Stavernhallen",
+   "bane": "Stavernhallen",
+   "turnering": "Jenter 12 år Vår B04",
+   "turnid": 452019
   },
   {
    "id": 8506473,
@@ -4304,25 +4304,6 @@
    "turnid": 452019
   },
   {
-   "id": 8506466,
-   "dato": "2027-03-07",
-   "tid": "1110",
-   "lag": "J13 1",
-   "lag2": null,
-   "hjemme": "Ros",
-   "borte": "Gjerpen",
-   "gjerpenHjemme": false,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "ROS Arena",
-   "bane": "ROS Arena",
-   "turnering": "Jenter 13 år Vår A02",
-   "turnid": 452037
-  },
-  {
    "id": 8508352,
    "dato": "2027-03-07",
    "tid": "1150",
@@ -4986,6 +4967,25 @@
    "bane": "Reistad Arena B",
    "turnering": "Jenter 16 år Vår B01",
    "turnid": 452719
+  },
+  {
+   "id": 8506466,
+   "dato": "2027-04-11",
+   "tid": "1815",
+   "lag": "J13 1",
+   "lag2": null,
+   "hjemme": "Ros",
+   "borte": "Gjerpen",
+   "gjerpenHjemme": false,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "ROS Arena",
+   "bane": "ROS Arena",
+   "turnering": "Jenter 13 år Vår A02",
+   "turnid": 452037
   }
  ]
 }
