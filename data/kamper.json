@@ -3107,6 +3107,25 @@
    "turnid": 452019
   },
   {
+   "id": 8521823,
+   "dato": "2027-01-09",
+   "tid": "1240",
+   "lag": "J16 1",
+   "lag2": null,
+   "hjemme": "Gjerpen",
+   "borte": "HK-72 Sande",
+   "gjerpenHjemme": true,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Gjerpenhallen",
+   "bane": "Gjerpenhallen",
+   "turnering": "Jenter 16 år Vår A02",
+   "turnid": 452718
+  },
+  {
    "id": 8518646,
    "dato": "2027-01-09",
    "tid": "1330",
@@ -3124,25 +3143,6 @@
    "bane": "Bugårdshallen B",
    "turnering": "Jenter 11 år Vår B01",
    "turnid": 452027
-  },
-  {
-   "id": 8521823,
-   "dato": "2027-01-09",
-   "tid": "1340",
-   "lag": "J16 1",
-   "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "HK-72 Sande",
-   "gjerpenHjemme": true,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter 16 år Vår A02",
-   "turnid": 452718
   },
   {
    "id": 8506460,
