@@ -4532,25 +4532,6 @@
    "turnid": 452026
   },
   {
-   "id": 8505907,
-   "dato": "2027-03-14",
-   "tid": "1055",
-   "lag": "J12 1",
-   "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Herkules 2",
-   "gjerpenHjemme": true,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter 12 år Vår B04",
-   "turnid": 452019
-  },
-  {
    "id": 8518633,
    "dato": "2027-03-14",
    "tid": "1100",
@@ -4720,6 +4701,25 @@
    "bane": "Gjerpenhallen",
    "turnering": "Jenter 14 år Vår A01",
    "turnid": 452277
+  },
+  {
+   "id": 8505907,
+   "dato": "2027-04-04",
+   "tid": "1055",
+   "lag": "J12 1",
+   "lag2": null,
+   "hjemme": "Gjerpen",
+   "borte": "Herkules 2",
+   "gjerpenHjemme": true,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Gjerpenhallen",
+   "bane": "Gjerpenhallen",
+   "turnering": "Jenter 12 år Vår B04",
+   "turnid": 452019
   },
   {
    "id": 8521850,
