@@ -3544,25 +3544,6 @@
    "turnid": 452626
   },
   {
-   "id": 8511371,
-   "dato": "2027-01-24",
-   "tid": "1115",
-   "lag": "J14 2",
-   "lag2": null,
-   "hjemme": "Larvik Turn 2",
-   "borte": "Gjerpen 2",
-   "gjerpenHjemme": false,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Fagerlihallen",
-   "bane": "Fagerlihallen",
-   "turnering": "Jenter 14 år Vår B01",
-   "turnid": 452278
-  },
-  {
    "id": 8511280,
    "dato": "2027-01-24",
    "tid": "1240",
@@ -3620,23 +3601,23 @@
    "turnid": 452019
   },
   {
-   "id": 8506473,
-   "dato": "2027-01-30",
-   "tid": "1000",
-   "lag": "J13 1",
+   "id": 8511371,
+   "dato": "2027-01-28",
+   "tid": "2000",
+   "lag": "J14 2",
    "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Teie",
-   "gjerpenHjemme": true,
+   "hjemme": "Larvik Turn 2",
+   "borte": "Gjerpen 2",
+   "gjerpenHjemme": false,
    "internt": false,
    "res": null,
    "spilt": false,
    "utsatt": false,
    "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter 13 år Vår A02",
-   "turnid": 452037
+   "hall": "Farrishallen",
+   "bane": "Farrishallen",
+   "turnering": "Jenter 14 år Vår B01",
+   "turnid": 452278
   },
   {
    "id": 8518612,
@@ -3696,6 +3677,25 @@
    "turnid": 452026
   },
   {
+   "id": 8521832,
+   "dato": "2027-01-30",
+   "tid": "1350",
+   "lag": "J16 1",
+   "lag2": null,
+   "hjemme": "Gjerpen",
+   "borte": "Reistad 2",
+   "gjerpenHjemme": true,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Gjerpenhallen",
+   "bane": "Gjerpenhallen",
+   "turnering": "Jenter 16 år Vår A02",
+   "turnid": 452718
+  },
+  {
    "id": 8508343,
    "dato": "2027-01-30",
    "tid": "1420",
@@ -3717,7 +3717,7 @@
   {
    "id": 8518614,
    "dato": "2027-01-30",
-   "tid": "1440",
+   "tid": "1455",
    "lag": "J11 3",
    "lag2": null,
    "hjemme": "Gjerpen 3",
@@ -3791,13 +3791,13 @@
    "turnid": 452027
   },
   {
-   "id": 8521832,
+   "id": 8506473,
    "dato": "2027-01-31",
-   "tid": "1435",
-   "lag": "J16 1",
+   "tid": "1630",
+   "lag": "J13 1",
    "lag2": null,
    "hjemme": "Gjerpen",
-   "borte": "Reistad 2",
+   "borte": "Teie",
    "gjerpenHjemme": true,
    "internt": false,
    "res": null,
@@ -3806,8 +3806,8 @@
    "avlyst": false,
    "hall": "Gjerpenhallen",
    "bane": "Gjerpenhallen",
-   "turnering": "Jenter 16 år Vår A02",
-   "turnid": 452718
+   "turnering": "Jenter 13 år Vår A02",
+   "turnid": 452037
   },
   {
    "id": 8522388,
@@ -4038,13 +4038,13 @@
    "turnid": 452626
   },
   {
-   "id": 8511304,
+   "id": 8521943,
    "dato": "2027-02-14",
-   "tid": "1055",
-   "lag": "J14 1",
+   "tid": "1100",
+   "lag": "J16 2",
    "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Larvik Turn",
+   "hjemme": "Gjerpen 2",
+   "borte": "Teie 3",
    "gjerpenHjemme": true,
    "internt": false,
    "res": null,
@@ -4053,8 +4053,8 @@
    "avlyst": false,
    "hall": "Gjerpenhallen",
    "bane": "Gjerpenhallen",
-   "turnering": "Jenter 14 år Vår A01",
-   "turnid": 452277
+   "turnering": "Jenter 16 år Vår B01",
+   "turnid": 452719
   },
   {
    "id": 8508352,
@@ -4076,25 +4076,6 @@
    "turnid": 452026
   },
   {
-   "id": 8521943,
-   "dato": "2027-02-14",
-   "tid": "1150",
-   "lag": "J16 2",
-   "lag2": null,
-   "hjemme": "Gjerpen 2",
-   "borte": "Teie 3",
-   "gjerpenHjemme": true,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter 16 år Vår B01",
-   "turnid": 452719
-  },
-  {
    "id": 8506479,
    "dato": "2027-02-14",
    "tid": "1200",
@@ -4112,6 +4093,25 @@
    "bane": "Farrishallen",
    "turnering": "Jenter 13 år Vår A02",
    "turnid": 452037
+  },
+  {
+   "id": 8511304,
+   "dato": "2027-02-14",
+   "tid": "1205",
+   "lag": "J14 1",
+   "lag2": null,
+   "hjemme": "Gjerpen",
+   "borte": "Larvik Turn",
+   "gjerpenHjemme": true,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Gjerpenhallen",
+   "bane": "Gjerpenhallen",
+   "turnering": "Jenter 14 år Vår A01",
+   "turnid": 452277
   },
   {
    "id": 8518622,
