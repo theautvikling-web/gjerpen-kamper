@@ -3278,25 +3278,6 @@
    "turnid": 452037
   },
   {
-   "id": 8522377,
-   "dato": "2027-01-16",
-   "tid": "1420",
-   "lag": "J20 1",
-   "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Hønefoss",
-   "gjerpenHjemme": true,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter Junior Vår B01",
-   "turnid": 452626
-  },
-  {
    "id": 8511269,
    "dato": "2027-01-16",
    "tid": "1600",
@@ -3618,6 +3599,25 @@
    "bane": "Farrishallen",
    "turnering": "Jenter 14 år Vår B01",
    "turnid": 452278
+  },
+  {
+   "id": 8522377,
+   "dato": "2027-01-28",
+   "tid": "2000",
+   "lag": "J20 1",
+   "lag2": null,
+   "hjemme": "Gjerpen",
+   "borte": "Hønefoss",
+   "gjerpenHjemme": true,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Gjerpenhallen",
+   "bane": "Gjerpenhallen",
+   "turnering": "Jenter Junior Vår B01",
+   "turnid": 452626
   },
   {
    "id": 8518612,
@@ -4019,25 +4019,6 @@
    "turnid": 452718
   },
   {
-   "id": 8522399,
-   "dato": "2027-02-13",
-   "tid": "1655",
-   "lag": "J20 1",
-   "lag2": null,
-   "hjemme": "Gjerpen",
-   "borte": "Sandar",
-   "gjerpenHjemme": true,
-   "internt": false,
-   "res": null,
-   "spilt": false,
-   "utsatt": false,
-   "avlyst": false,
-   "hall": "Gjerpenhallen",
-   "bane": "Gjerpenhallen",
-   "turnering": "Jenter Junior Vår B01",
-   "turnid": 452626
-  },
-  {
    "id": 8521943,
    "dato": "2027-02-14",
    "tid": "1100",
@@ -4095,13 +4076,13 @@
    "turnid": 452037
   },
   {
-   "id": 8511304,
+   "id": 8522399,
    "dato": "2027-02-14",
-   "tid": "1205",
-   "lag": "J14 1",
+   "tid": "1400",
+   "lag": "J20 1",
    "lag2": null,
    "hjemme": "Gjerpen",
-   "borte": "Larvik Turn",
+   "borte": "Sandar",
    "gjerpenHjemme": true,
    "internt": false,
    "res": null,
@@ -4110,8 +4091,8 @@
    "avlyst": false,
    "hall": "Gjerpenhallen",
    "bane": "Gjerpenhallen",
-   "turnering": "Jenter 14 år Vår A01",
-   "turnid": 452277
+   "turnering": "Jenter Junior Vår B01",
+   "turnid": 452626
   },
   {
    "id": 8518622,
@@ -4169,6 +4150,25 @@
    "bane": "Ulefosshallen",
    "turnering": "Jenter 14 år Vår B01",
    "turnid": 452278
+  },
+  {
+   "id": 8511304,
+   "dato": "2027-02-18",
+   "tid": "1830",
+   "lag": "J14 1",
+   "lag2": null,
+   "hjemme": "Gjerpen",
+   "borte": "Larvik Turn",
+   "gjerpenHjemme": true,
+   "internt": false,
+   "res": null,
+   "spilt": false,
+   "utsatt": false,
+   "avlyst": false,
+   "hall": "Gjerpenhallen",
+   "bane": "Gjerpenhallen",
+   "turnering": "Jenter 14 år Vår A01",
+   "turnid": 452277
   },
   {
    "id": 8518624,
